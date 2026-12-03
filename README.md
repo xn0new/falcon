@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/falcon.png" alt="Falcon PE Loader" width="280" />
+  <img src="assets/falcon.jpg" alt="Falcon PE Loader" width="280" />
 </p>
 
 <h1 align="center">Falcon</h1>

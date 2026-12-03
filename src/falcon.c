@@ -443,6 +443,7 @@ static int falcon_xor(uint8_t *sect_name, uint8_t *p, size_t n)
     char min = 'a', max = 'Z';
 
     /* key creation */
+    srand(time(NULL));
     for (uint32_t i = 0; i < key_size - 1; ++i) {
         char rd_num = (char)(rand() % (max - min + 1) + min);
         key[i] = rd_num;
